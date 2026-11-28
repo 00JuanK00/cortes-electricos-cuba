@@ -1,5 +1,61 @@
 [
   {
+    "id": 22496,
+    "fecha": "28 de Nov del 2026 a las 07:51 PM",
+    "hora_utc": "2026-11-28 23:51",
+    "mensaje": "✍️Ante cualquier duda conozca sobre la terminología eléctrica\n\n🔹Las averías pueden ser:\n\n➡️Primarias: Afecta un volumen grande de población pues son las líneas de distribución a 13.8 kV y puede afectar varias manzanas, incluso repartos completos.\n\n➡️Secundarias: Afecta a todos los clientes que se alimenten del mismo transformador, puede afectar una o varias cuadras.\n\n➡️De servicio: Afectan 1 solo cliente o instalación generalmente producto a daños en la acometida, metro contador, etc.).",
+    "timestamp": 1795909888,
+    "timestamp_local": 1795909888
+  },
+  {
+    "id": 22495,
+    "fecha": "28 de Nov del 2026 a las 07:08 PM",
+    "hora_utc": "2026-11-28 23:08",
+    "mensaje": "🛠Se declara en avería el Circuito 33 Kv: 6310\nTK20 Becerra \nTK21 Tunazúcar\nTK39 Providencia IV \nTK50 Vázquez \nTK51 Santa Teresa \nTK54 Vázquez",
+    "timestamp": 1795907307,
+    "timestamp_local": 1795907307
+  },
+  {
+    "id": 22494,
+    "fecha": "28 de Nov del 2026 a las 06:51 PM",
+    "hora_utc": "2026-11-28 22:51",
+    "mensaje": "📣 Actualización del Sistema Electroenergético\nDebido al significativo déficit energético que enfrenta nuestro país y la disponibilidad limitada del Sistema Eléctrico Nacional(SEN)en comparación con la demanda actual, lamentamos no poder proporcionar una programación detallada de las afectaciones en el suministro eléctrico. Agradecemos su compresión y ofrecemos nuestras más sinceras disculpas por las molestias que esto pueda causarles.",
+    "timestamp": 1795906260,
+    "timestamp_local": 1795906260
+  },
+  {
+    "id": 22493,
+    "fecha": "28 de Nov del 2026 a las 06:21 PM",
+    "hora_utc": "2026-11-28 22:21",
+    "mensaje": "Se secciona la avería del circuito 33 Kv 6230, Quedando solo afectada la zona de de Santo Domingo 1, 2 y 3",
+    "timestamp": 1795904483,
+    "timestamp_local": 1795904483
+  },
+  {
+    "id": 22492,
+    "fecha": "28 de Nov del 2026 a las 06:16 PM",
+    "hora_utc": "2026-11-28 22:16",
+    "mensaje": "Queda solucionada la avería del circuito 6840 Los Kilómetros de Amancio\n.",
+    "timestamp": 1795904182,
+    "timestamp_local": 1795904182
+  },
+  {
+    "id": 22491,
+    "fecha": "28 de Nov del 2026 a las 05:22 PM",
+    "hora_utc": "2026-11-28 21:22",
+    "mensaje": "Se repara ala avería que afectaba los circuitos TK93, TK98, TK99",
+    "timestamp": 1795900957,
+    "timestamp_local": 1795900957
+  },
+  {
+    "id": 22490,
+    "fecha": "28 de Nov del 2026 a las 03:43 PM",
+    "hora_utc": "2026-11-28 19:43",
+    "mensaje": "Se encuentran en avería los siguientes circuitos:\nTK93 Delicia\nTK98 San Manuel\nTK99 Santa Marías",
+    "timestamp": 1795895031,
+    "timestamp_local": 1795895031
+  },
+  {
     "id": 22488,
     "fecha": "28 de Nov del 2026 a las 12:52 PM",
     "hora_utc": "2026-11-28 16:52",
@@ -78,61 +134,5 @@
     "mensaje": "🔷A las 12:25 horas del mediodía quedan restablecidas las averías de los circuitos 33KV Amancio 6840 - 2020 Colombia",
     "timestamp": 1795813766,
     "timestamp_local": 1795813766
-  },
-  {
-    "id": 22476,
-    "fecha": "27 de Nov del 2026 a las 03:49 PM",
-    "hora_utc": "2026-11-27 19:49",
-    "mensaje": "💥💥💥Conozca conceptos básicos para nuestra Empresa💥💥💥\n⚡️Acometida: Cable conductor derivado de las líneas secundarias de distribución que alimentan el servicio eléctrico hasta un punto de apoyo o empalme de un cliente específico y que pueden ser aéreas o soterradas.\n                                                                                                                                       📌Alta, Media, Baja Tensión:                                                                                                 ➡️En Alta Tensión se ubican los clientes conectados a 110 y 220 KV o a menos de 5 km por líneas de 33 KV.                                                                                                               ➡️En Media Tensión se ubican los clientes conectados a un transformador de uso exclusivo y que no estén incluidos en la Alta tensión.                                                                   ➡️En Baja Tensión se ubican los consumidores que toman servicio de un transformador de uso colectivo, en bajo voltaje.  \n                                                                           \n📌Área Servida: Es la superficie de terreno cubierta o a cubrir por los tendidos de distribución secundaria dedicados al suministro de energía eléctrica a los clientes, que dentro de una distancia máxima de 30 metros lineales de dichas líneas lo solicitan sin costo alguno para ellos.",
-    "timestamp": 1795808941,
-    "timestamp_local": 1795808941
-  },
-  {
-    "id": 22475,
-    "fecha": "27 de Nov del 2026 a las 02:57 PM",
-    "hora_utc": "2026-11-27 18:57",
-    "mensaje": "➡️Los disparos de circuito tienen diferentes aristas todas con distintos significados, es decir que ocurren por varias causas. Entre ellas encontramos:\n\n👉-Disparo de Circuito con Recierre: El conocido por los clientes como “quita y pon de corriente” es un tipo de protección utilizada mundialmente a partir del 80% aproximadamente de las interrupciones eléctricas son transitorias. Este fenómeno lo hace una sola vez ante un evento de red y no es dañino para para nuestros equipos electrodomésticos.\n\n👉- Disparo Automático por Frecuencia (DAF): El disparo por DAF ocurre cuando la frecuencia llega a valores mínimos permisibles que ponen en peligro la estabilidad del mismo y como protección desconecta varios circuitos de la Capital. Los mismo restablecen a medida que se vaya recuperando la frecuencia que tiene un valor de 60hz o ciclos por segundo.\n\n👉-Disparo de Circuito por Sobrecarga: Este ocurre mayormente en los horarios pico y en verano, ya que las altas temperaturas generan elevados consumos en la población y como consecuencia de ello fallas en los circuitos.\n\n👉-Disparo de Circuito por Posible Avería: Este fenómeno ocurre cuando existe una falla en algún circuito, ya sea soterrado, aéreo o en una subestación. Estas, a pesar de que son mucho más frecuentes cuando existe algún evento climatológico, pueden ocurrir en cualquier momento del día o la noche, ya que son situaciones que no cuentan con programación.",
-    "timestamp": 1795805823,
-    "timestamp_local": 1795805823
-  },
-  {
-    "id": 22474,
-    "fecha": "27 de Nov del 2026 a las 01:04 PM",
-    "hora_utc": "2026-11-27 17:04",
-    "mensaje": "👉1. Si presenta o conoce alguna avería, haga su reporte al Centro de Atención Telefónico📲 mediante el 18888, estamos a su servicio.\n2. Conocer de forma exacta la dirección de su vivienda (número de casa, calle, entre calles, reparto, localidad)\n3. Ubicar un punto de referencia, que permita llegar hasta su vivienda con mayor rapidez (lugar o persona reconocida en la zona)\n\n4. En caso de un cable caído, aunque usted crea que no está energizado, NO\nLO TOQUE. Repórtelo y preserve el lugar, hasta que llegue el personal \nde la Empresa.\n5. Anote el número de su reporte para ser utilizado en caso de reclamaciones, o para comprobar el estado del mismo.\n6. Si usted tiene servicio eléctrico, pero existen variaciones del voltaje, desconecte los equipos, para que no se dañen.",
-    "timestamp": 1795799095,
-    "timestamp_local": 1795799095
-  },
-  {
-    "id": 22473,
-    "fecha": "27 de Nov del 2026 a las 11:55 AM",
-    "hora_utc": "2026-11-27 15:55",
-    "mensaje": "📌 Estimados Clientes 📌\nLa Empresa Eléctrica Las Tunas pone a disposición de sus clientes un Centro de Atención Telefónica con el objetivo de brindar asistencia y responder a sus inquietudes. Para asegurar un flujo eficiente de comunicación, el centro cuenta con 38 líneas de entrada, gestionadas por 6 operadores en cada turno de trabajo.\nCuando los 6 operadores se encuentran atendiendo llamadas simultáneamente, las siguientes 32 llamadas entrantes son colocadas en una cola de espera, donde una operadora automática les informa que serán atendidas a la brevedad, acompañando la espera con música. En esta situación, se requiere paciencia por parte del cliente hasta que un operador se desocupe y su llamada sea transferida automáticamente. Sin embargo, el sistema tiene un límite. A partir de la llamada número 39, todas las líneas de entrada estarán ocupadas, lo que resultará en una señal de \"ocupado\" para el cliente. En este caso, para lograr contactar al centro, el cliente deberá intentar la llamada nuevamente hasta que una línea quede disponible. La Empresa Eléctrica Las Tunas trabaja continuamente para optimizar este servicio y agradece su comprensión.",
-    "timestamp": 1795794945,
-    "timestamp_local": 1795794945
-  },
-  {
-    "id": 22472,
-    "fecha": "27 de Nov del 2026 a las 11:01 AM",
-    "hora_utc": "2026-11-27 15:01",
-    "mensaje": "📣 Actualización del Sistema Electroenergético\nDebido al significativo déficit energético que enfrenta nuestro país y la disponibilidad limitada del Sistema Eléctrico Nacional(SEN)en comparación con la demanda actual, lamentamos no poder proporcionar una programación detallada de las afectaciones en el suministro eléctrico. Agradecemos su compresión y ofrecemos nuestras más sinceras disculpas por las molestias que esto pueda causarles.",
-    "timestamp": 1795791665,
-    "timestamp_local": 1795791665
-  },
-  {
-    "id": 22470,
-    "fecha": "27 de Nov del 2026 a las 08:40 AM",
-    "hora_utc": "2026-11-27 12:40",
-    "mensaje": "🔔Al cierre de las 8:31horas am del día 27/11/2026 se registra en la provincia un total de 486 interrupciones, de ellas 293 pendientes y 193 pendientes por solución.\n♦️Interrupciones pendientes por municipios:\n-Amancio: (7)\n-Jobabo: (16)\n-Colombia: (8)\n-Puerto Padre: (68)\n-Menéndez:(5)\n- Manatí: (7)\n-Majibacoa: (-)\n-Las Tunas: (182)\n\n🔔Se registra un total de 128 transformadores dañados, de ellos 42 en el sector estatal y 86 en el sector residencial de los cuales se encuentran en los siguientes municipios:\n-Amancio: (7)\n-Jobabo: (2)\n-Colombia: (4)\n -Puerto Padre: (11)\n -Menéndez: (14)\n -Manatí: (2)\n -Majibacoa: (1)\n- Las Tunas: (45)",
-    "timestamp": 1795783223,
-    "timestamp_local": 1795783223
-  },
-  {
-    "id": 22469,
-    "fecha": "27 de Nov del 2026 a las 08:01 AM",
-    "hora_utc": "2026-11-27 12:01",
-    "mensaje": "‼️Situación del SEN para el 27 de noviembre de 2026‼️.\n\n⚠️En el día de ayer se afectó el servicio por déficit de capacidad durante las 24 horas y se mantuvo la afectación durante todo el horario de la madrugada. La máxima afectación por déficit de capacidad de generación en el día de ayer fue de 1689         MW a las 18:40 horas.\n\n🌞La producción de energía de los parques solares fotovoltaicos fue de 3393 MWh, con 528 MW como máxima potencia entregada en el horario de la media con esta fuente de generación.  \n\n⚡️La disponibilidad del SEN a las 06:00 horas es de 1075 MW, la demanda 2100 MW con 1035 MW afectados. En el horario de la media se estima una afectación de 1300 MW.\n\n⚒️Se encuentran en avería la unidad 1 de la CTE Santa Cruz y la unidad 2 de la CTE Felton. Se encuentran en mantenimiento la unidad 3 de la CTE Santa Cruz, la unidad 5 de la CTE Nuevitas, la unidad 1 de la CTE Felton y la unidad 5 de la CTE Renté.\n\n👉🏻Las limitaciones en la generación térmica son de 494 MW.\n\n📈Se estima para el horario de máxima demanda una disponibilidad de 1100 MW con una demanda máxima de 2700 MW, para un déficit de 1600 MW, por lo que de mantenerse las condiciones previstas se pronostica una afectación de 1630 MW en este horario.\n\nUNE-MINEM",
-    "timestamp": 1795780899,
-    "timestamp_local": 1795780899
   }
 ]
