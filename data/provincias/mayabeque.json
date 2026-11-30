@@ -1,5 +1,69 @@
 [
   {
+    "id": 127003,
+    "fecha": "29 de Nov del 2026 a las 09:04 PM",
+    "hora_utc": "2026-11-30 01:04",
+    "mensaje": "🚨Por déficit de capacidad de generación se afecta el servicio en los siguientes circuitos:\n*Camacho 1 y 2 🚨",
+    "timestamp": 1796000679,
+    "timestamp_local": 1796000679
+  },
+  {
+    "id": 127002,
+    "fecha": "29 de Nov del 2026 a las 07:20 PM",
+    "hora_utc": "2026-11-29 23:20",
+    "mensaje": "♦️ Informamos a los clientes del circuito CTO que se encuentran afectados por disparo en las líneas ♦️",
+    "timestamp": 1795994432,
+    "timestamp_local": 1795994432
+  },
+  {
+    "id": 127001,
+    "fecha": "29 de Nov del 2026 a las 07:00 PM",
+    "hora_utc": "2026-11-29 23:00",
+    "mensaje": "♦️Informamos a los clientes del circuito Madruga que se encuentran afectados por posible avería♦️",
+    "timestamp": 1795993239,
+    "timestamp_local": 1795993239
+  },
+  {
+    "id": 127000,
+    "fecha": "29 de Nov del 2026 a las 06:56 PM",
+    "hora_utc": "2026-11-29 22:56",
+    "mensaje": "🚨Por déficit de capacidad de generación se afecta el servicio en el siguiente circuito:\n*Güines 1 🚨",
+    "timestamp": 1795993003,
+    "timestamp_local": 1795993003
+  },
+  {
+    "id": 126999,
+    "fecha": "29 de Nov del 2026 a las 06:45 PM",
+    "hora_utc": "2026-11-29 22:45",
+    "mensaje": "🚨Por déficit de capacidad de generación se afecta el servicio en los siguientes circuitos:\n*Nazareno\n*Babiney 🚨",
+    "timestamp": 1795992314,
+    "timestamp_local": 1795992314
+  },
+  {
+    "id": 126998,
+    "fecha": "29 de Nov del 2026 a las 06:16 PM",
+    "hora_utc": "2026-11-29 22:16",
+    "mensaje": "🚨Por déficit de capacidad de generación se afecta el servicio en los siguientes circuitos:\n*Quivicán\n*Magela 🚨",
+    "timestamp": 1795990601,
+    "timestamp_local": 1795990601
+  },
+  {
+    "id": 126997,
+    "fecha": "29 de Nov del 2026 a las 06:12 PM",
+    "hora_utc": "2026-11-29 22:12",
+    "mensaje": "🚨Por déficit de capacidad de generación se afecta el servicio en el siguiente circuito:\n*Surgidero 🚨",
+    "timestamp": 1795990327,
+    "timestamp_local": 1795990327
+  },
+  {
+    "id": 126996,
+    "fecha": "29 de Nov del 2026 a las 06:07 PM",
+    "hora_utc": "2026-11-29 22:07",
+    "mensaje": "🚨Por déficit de capacidad de generación se afecta el servicio en los siguientes circuitos:\n*Jaruco 2\n*6 de San José🚨",
+    "timestamp": 1795990047,
+    "timestamp_local": 1795990047
+  },
+  {
     "id": 126995,
     "fecha": "29 de Nov del 2026 a las 05:20 PM",
     "hora_utc": "2026-11-29 21:20",
@@ -86,53 +150,5 @@
     "mensaje": "🟢 12:55 || En linea Energas Jaruco 2.",
     "timestamp": 1795972232,
     "timestamp_local": 1795972232
-  },
-  {
-    "id": 126982,
-    "fecha": "29 de Nov del 2026 a las 01:00 PM",
-    "hora_utc": "2026-11-29 17:00",
-    "mensaje": "🚨Por déficit de capacidad de generación se afecta el servicio en el siguiente circuito:\n*Güines 2\n*Salud 1🚨",
-    "timestamp": 1795971659,
-    "timestamp_local": 1795971659
-  },
-  {
-    "id": 126981,
-    "fecha": "29 de Nov del 2026 a las 12:31 PM",
-    "hora_utc": "2026-11-29 16:31",
-    "mensaje": "🔴 11:45 || Fuera de línea Energas Jaruco 2 por oscilación,  debido a disparo de Linea de 110 kV L_R107-8930 -Regla - Melones.",
-    "timestamp": 1795969901,
-    "timestamp_local": 1795969901
-  },
-  {
-    "id": 126979,
-    "fecha": "29 de Nov del 2026 a las 12:26 PM",
-    "hora_utc": "2026-11-29 16:26",
-    "mensaje": "🚨Por déficit de capacidad de generación se afecta el servicio en el siguiente circuito:\n*2 de San José 🚨",
-    "timestamp": 1795969578,
-    "timestamp_local": 1795969578
-  },
-  {
-    "id": 126978,
-    "fecha": "29 de Nov del 2026 a las 12:22 PM",
-    "hora_utc": "2026-11-29 16:22",
-    "mensaje": "🚨Por déficit de capacidad de generación se afecta el servicio en el siguiente circuito:\n*Batabanó 🚨",
-    "timestamp": 1795969376,
-    "timestamp_local": 1795969376
-  },
-  {
-    "id": 126977,
-    "fecha": "29 de Nov del 2026 a las 12:17 PM",
-    "hora_utc": "2026-11-29 16:17",
-    "mensaje": "🚨Por déficit de capacidad de generación se afecta el servicio en el siguiente circuito:\n*Aguacate 🚨",
-    "timestamp": 1795969073,
-    "timestamp_local": 1795969073
-  },
-  {
-    "id": 126976,
-    "fecha": "29 de Nov del 2026 a las 12:17 PM",
-    "hora_utc": "2026-11-29 16:17",
-    "mensaje": "🚨Por déficit de capacidad de generación se afecta el servicio en el siguiente circuito:\n*Caamaño 🚨",
-    "timestamp": 1795969046,
-    "timestamp_local": 1795969046
   }
 ]
