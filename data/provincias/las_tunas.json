@@ -1,5 +1,21 @@
 [
   {
+    "id": 22516,
+    "fecha": "30 de Nov del 2026 a las 08:24 AM",
+    "hora_utc": "2026-11-30 12:24",
+    "mensaje": "🚨Nota informativa🚨 \n\nSituación del SEN para el 30 de noviembre de 2026.\n\n📅En el día de ayer se afectó el servicio por déficit de capacidad durante las 24 horas y se mantuvo la afectación durante todo el horario de la madrugada. La máxima afectación por déficit de capacidad de generación en el día de ayer fue de 1745        MW a las 18:40 horas.\n\n☀️La producción energías de los parques solares fotovoltaicos fue de 3856 MWh, con 599 MW como máxima potencia entregada en el horario de la media con esta fuente de generación.  \n\n👉La disponibilidad del SEN a las 06:00 horas es de 1070 MW, la demanda 2170 MW con 1100 MW afectados. En el horario de la media se estima una afectación de 1250 MW.\n\n🛠️Se encuentran en avería la unidad 1 de la CTE Santa Cruz, la unidad 2 de la CTE Felton. Se encuentran en mantenimiento la unidad 3 de la CTE Santa Cruz, la unidad 5 de la CTE Nuevitas, la unidad 1 de la CTE Felton y la unidad 5 de la CTE Renté.\n\n👉Las limitaciones en la generación térmica son de 350 MW.\n\n👉Se estima para el horario el completamiento de la unidad 6 de Energás Jaruco con 20 MW.\n\n📈Con este pronóstico se estima para el horario de máxima demanda una disponibilidad de 1090 MW con una demanda máxima de 2850 MW, para un déficit de 1760 MW, por lo que de mantenerse las condiciones previstas se pronostica una afectación de 1790 MW en este horario.",
+    "timestamp": 1796041471,
+    "timestamp_local": 1796041471
+  },
+  {
+    "id": 22515,
+    "fecha": "30 de Nov del 2026 a las 07:18 AM",
+    "hora_utc": "2026-11-30 11:18",
+    "mensaje": "Se mantienen en la provincia los siguientes circuitos en avería:\n-Del circuito 33 KV 6230: Santo Domingo 1, Santo Domingo 2 y Santo Domingo3 del municipio de Menéndez \n-TK99 Santa Marías\n-TK98 San Manuel, La Pedrera\n-TK91 Macagua",
+    "timestamp": 1796037534,
+    "timestamp_local": 1796037534
+  },
+  {
     "id": 22509,
     "fecha": "29 de Nov del 2026 a las 12:02 PM",
     "hora_utc": "2026-11-29 16:02",
@@ -102,37 +118,5 @@
     "mensaje": "📣Se les informa a los clientes de los circuitos siguientes que se encuentran afectados por emergencia por línea secundaria en el suelo :\nTK12 Las 40 y Nuevo Sosa\nTK6 Calle Cuba y zona sur de Buena Vista",
     "timestamp": 1795912508,
     "timestamp_local": 1795912508
-  },
-  {
-    "id": 22496,
-    "fecha": "28 de Nov del 2026 a las 07:51 PM",
-    "hora_utc": "2026-11-28 23:51",
-    "mensaje": "✍️Ante cualquier duda conozca sobre la terminología eléctrica\n\n🔹Las averías pueden ser:\n\n➡️Primarias: Afecta un volumen grande de población pues son las líneas de distribución a 13.8 kV y puede afectar varias manzanas, incluso repartos completos.\n\n➡️Secundarias: Afecta a todos los clientes que se alimenten del mismo transformador, puede afectar una o varias cuadras.\n\n➡️De servicio: Afectan 1 solo cliente o instalación generalmente producto a daños en la acometida, metro contador, etc.).",
-    "timestamp": 1795909888,
-    "timestamp_local": 1795909888
-  },
-  {
-    "id": 22495,
-    "fecha": "28 de Nov del 2026 a las 07:08 PM",
-    "hora_utc": "2026-11-28 23:08",
-    "mensaje": "🛠Se declara en avería el Circuito 33 Kv: 6310\nTK20 Becerra \nTK21 Tunazúcar\nTK39 Providencia IV \nTK50 Vázquez \nTK51 Santa Teresa \nTK54 Vázquez",
-    "timestamp": 1795907307,
-    "timestamp_local": 1795907307
-  },
-  {
-    "id": 22494,
-    "fecha": "28 de Nov del 2026 a las 06:51 PM",
-    "hora_utc": "2026-11-28 22:51",
-    "mensaje": "📣 Actualización del Sistema Electroenergético\nDebido al significativo déficit energético que enfrenta nuestro país y la disponibilidad limitada del Sistema Eléctrico Nacional(SEN)en comparación con la demanda actual, lamentamos no poder proporcionar una programación detallada de las afectaciones en el suministro eléctrico. Agradecemos su compresión y ofrecemos nuestras más sinceras disculpas por las molestias que esto pueda causarles.",
-    "timestamp": 1795906260,
-    "timestamp_local": 1795906260
-  },
-  {
-    "id": 22493,
-    "fecha": "28 de Nov del 2026 a las 06:21 PM",
-    "hora_utc": "2026-11-28 22:21",
-    "mensaje": "Se secciona la avería del circuito 33 Kv 6230, Quedando solo afectada la zona de de Santo Domingo 1, 2 y 3",
-    "timestamp": 1795904483,
-    "timestamp_local": 1795904483
   }
 ]
