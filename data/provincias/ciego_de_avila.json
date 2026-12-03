@@ -1,114 +1,122 @@
 [
   {
-    "id": 42288,
-    "fecha": "02 de Dec del 2026 a las 10:06 AM",
-    "hora_utc": "2026-12-02 14:06",
+    "id": 42308,
+    "fecha": "03 de Dec del 2026 a las 02:42 PM",
+    "hora_utc": "2026-12-03 18:42",
+    "mensaje": "🔉Información.\n👉 Se restablece el circuito  A206.",
+    "timestamp": 1796323332,
+    "timestamp_local": 1796323332
+  },
+  {
+    "id": 42307,
+    "fecha": "03 de Dec del 2026 a las 01:33 PM",
+    "hora_utc": "2026-12-03 17:33",
+    "mensaje": "🔉Información :\n👉Tenemos 35 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
+    "timestamp": 1796319218,
+    "timestamp_local": 1796319218
+  },
+  {
+    "id": 42306,
+    "fecha": "03 de Dec del 2026 a las 01:24 PM",
+    "hora_utc": "2026-12-03 17:24",
+    "mensaje": "🔉Información.\n👉 En breve se restablecerán los circuitos  Cítrico II e Isaca, Falla y Ranchuelo.",
+    "timestamp": 1796318644,
+    "timestamp_local": 1796318644
+  },
+  {
+    "id": 42305,
+    "fecha": "03 de Dec del 2026 a las 12:58 PM",
+    "hora_utc": "2026-12-03 16:58",
+    "mensaje": "🔉Información.\n👉 En breve se restablecerán los circuitos  A102, Morón Sur.",
+    "timestamp": 1796317134,
+    "timestamp_local": 1796317134
+  },
+  {
+    "id": 42304,
+    "fecha": "03 de Dec del 2026 a las 10:33 AM",
+    "hora_utc": "2026-12-03 14:33",
+    "mensaje": "🔉Información.\n👉 En breve se restablecerán los circuitos 1, A104, A106, A110 y Violeta, Pablo, Ognara, Tres Marías, Montoto y Miraflores.",
+    "timestamp": 1796308383,
+    "timestamp_local": 1796308383
+  },
+  {
+    "id": 42302,
+    "fecha": "03 de Dec del 2026 a las 09:06 AM",
+    "hora_utc": "2026-12-03 13:06",
+    "mensaje": "🔉Información.\n👉 Se encuentra en fallo el circuito de Corojo. Se recorren las líneas para encontrar la avería y solucionar  en el menor tiempo posible.",
+    "timestamp": 1796303187,
+    "timestamp_local": 1796303187
+  },
+  {
+    "id": 42301,
+    "fecha": "03 de Dec del 2026 a las 08:16 AM",
+    "hora_utc": "2026-12-03 12:16",
+    "mensaje": "🔉Información :\n👉 Continuamos con  28 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
+    "timestamp": 1796300215,
+    "timestamp_local": 1796300215
+  },
+  {
+    "id": 42300,
+    "fecha": "03 de Dec del 2026 a las 07:43 AM",
+    "hora_utc": "2026-12-03 11:43",
+    "mensaje": "🚨Nota informativa🚨\n\n📅Situación del SEN para el 3 de diciembre de 2026.\n\n👉En el día de ayer se afectó el servicio por déficit de capacidad durante las 24 horas y se mantuvo la afectación durante todo el horario de la madrugada. La máxima afectación por déficit de capacidad de generación en el día de ayer fue de 1622 MW a las 18:50 horas.\n\n☀️La producción energías de los parques solares fotovoltaicos fue de 4423 MWh, con 688 MW como máxima potencia entregada en el horario de la media con esta fuente de generación.  \n\n👉La disponibilidad del SEN a las 06:00 horas es de 1090 MW, la demanda 2134 MW con 1042 MW afectados. En el horario de la media se estima una afectación de 1150 MW.\n\n🛠Se encuentran en avería la unidad 8 de la CTE Mariel, la unidad 1 de la CTE Santa Cruz y la unidad 2 de la CTE Felton. Se encuentran en mantenimiento la unidad 3 de la CTE Santa Cruz, la unidad 3 de la CTE Cienfuegos, la unidad 5 de la CTE Nuevitas y la unidad 5 de la CTE Renté.\n\n👉Las limitaciones en la generación térmica son de 461 MW.\n\n📈Se estima para el horario de máxima demanda una disponibilidad de 1090 MW con una demanda máxima de 2800 MW, para un déficit de 1710 MW, por lo que de mantenerse las condiciones previstas se pronostica una afectación de 1730 MW en este horario.\n\nUNE-MINEM",
+    "timestamp": 1796298235,
+    "timestamp_local": 1796298235
+  },
+  {
+    "id": 42299,
+    "fecha": "03 de Dec del 2026 a las 05:29 AM",
+    "hora_utc": "2026-12-03 09:29",
+    "mensaje": "🔉Información :\n👉 Continuamos con  28 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
+    "timestamp": 1796290149,
+    "timestamp_local": 1796290149
+  },
+  {
+    "id": 42297,
+    "fecha": "03 de Dec del 2026 a las 12:48 AM",
+    "hora_utc": "2026-12-03 04:48",
+    "mensaje": "🔉Información :\n👉 Continuamos con  28 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
+    "timestamp": 1796273286,
+    "timestamp_local": 1796273286
+  },
+  {
+    "id": 42295,
+    "fecha": "02 de Dec del 2026 a las 09:25 PM",
+    "hora_utc": "2026-12-03 01:25",
+    "mensaje": "🔉Información :\n👉 Continuamos con  28 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
+    "timestamp": 1796261110,
+    "timestamp_local": 1796261110
+  },
+  {
+    "id": 42293,
+    "fecha": "02 de Dec del 2026 a las 05:45 PM",
+    "hora_utc": "2026-12-02 21:45",
+    "mensaje": "🔉Información :\n👉Tenemos 28 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
+    "timestamp": 1796247922,
+    "timestamp_local": 1796247922
+  },
+  {
+    "id": 42292,
+    "fecha": "02 de Dec del 2026 a las 05:14 PM",
+    "hora_utc": "2026-12-02 21:14",
+    "mensaje": "🔉Información :\n👉Continuamos con 45 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
+    "timestamp": 1796246094,
+    "timestamp_local": 1796246094
+  },
+  {
+    "id": 42291,
+    "fecha": "02 de Dec del 2026 a las 02:26 PM",
+    "hora_utc": "2026-12-02 18:26",
+    "mensaje": "🔉Información.\n👉 Se encuentra en fallo del circuito Cítrico III en Palmarito, Fontanal, Ceballo 12, Los Rabelos, Marsella, E/B Felipe Torres. Se recorren las líneas para encontrar la avería y solucionar  en el menor tiempo posible.",
+    "timestamp": 1796236011,
+    "timestamp_local": 1796236011
+  },
+  {
+    "id": 42290,
+    "fecha": "02 de Dec del 2026 a las 01:07 PM",
+    "hora_utc": "2026-12-02 17:07",
     "mensaje": "🔉Información :\n👉Tenemos 45 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
-    "timestamp": 1796220391,
-    "timestamp_local": 1796220391
-  },
-  {
-    "id": 42287,
-    "fecha": "02 de Dec del 2026 a las 09:05 AM",
-    "hora_utc": "2026-12-02 13:05",
-    "mensaje": "🔉Información :\n👉 Continuamos con 30 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
-    "timestamp": 1796216754,
-    "timestamp_local": 1796216754
-  },
-  {
-    "id": 42286,
-    "fecha": "02 de Dec del 2026 a las 07:13 AM",
-    "hora_utc": "2026-12-02 11:13",
-    "mensaje": "🚨Nota informativa🚨\n \n📅Situación del SEN para el 2 de diciembre de 2026.\n  \n👉En el día de ayer se afectó el servicio por déficit de capacidad durante las 24 horas y se mantuvo la afectación durante todo el horario de la madrugada. La máxima afectación por déficit de capacidad de generación en el día de ayer fue de 1715        MW a las 18:50 horas.\n  \n🌞La producción energías de los parques solares fotovoltaicos fue de 4285 MWh, con 666 MW como máxima potencia entregada en el horario de la media con esta fuente de generación. \n \n👉La disponibilidad del SEN a las 06:00 horas es de 1135 MW, la demanda 2228 MW con 1100 MW afectados. En el horario de la media se estima una afectación de 1250 MW.\n \n🛠Se encuentran en avería la unidad 1 de la CTE Santa Cruz, la unidad 2 de la CTE Felton y la unidad 3 de la CTE Rente. Se encuentran en mantenimiento la unidad 3 de la CTE Santa Cruz, la unidad 3 de la CTE Céspedes, la unidad 5 de la CTE Nuevitas y la unidad 5 de la CTE Renté.\n \n👉Las limitaciones en la generación térmica son de 441 MW.\n \n \n📈Se estima para el horario de máxima demanda una disponibilidad de 1135 MW con una demanda máxima de 2800 MW, para un déficit de 1665 MW, por lo que de mantenerse las condiciones previstas se pronostica una afectación de 1695 MW en este horario.\n \n \n**UNE-MINEM---07:00 horas.**",
-    "timestamp": 1796210007,
-    "timestamp_local": 1796210007
-  },
-  {
-    "id": 42285,
-    "fecha": "02 de Dec del 2026 a las 05:49 AM",
-    "hora_utc": "2026-12-02 09:49",
-    "mensaje": "🔉Información :\n👉 Continuamos con 30 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
-    "timestamp": 1796204949,
-    "timestamp_local": 1796204949
-  },
-  {
-    "id": 42283,
-    "fecha": "02 de Dec del 2026 a las 01:45 AM",
-    "hora_utc": "2026-12-02 05:45",
-    "mensaje": "🔉Información :\n👉 Continuamos con 30 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
-    "timestamp": 1796190333,
-    "timestamp_local": 1796190333
-  },
-  {
-    "id": 42281,
-    "fecha": "01 de Dec del 2026 a las 10:29 PM",
-    "hora_utc": "2026-12-02 02:29",
-    "mensaje": "🔉Información :\n👉 Tenemos 30 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
-    "timestamp": 1796178598,
-    "timestamp_local": 1796178598
-  },
-  {
-    "id": 42279,
-    "fecha": "01 de Dec del 2026 a las 05:52 PM",
-    "hora_utc": "2026-12-01 21:52",
-    "mensaje": "🔉Información :\n👉 Tenemos 30 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
-    "timestamp": 1796161946,
-    "timestamp_local": 1796161946
-  },
-  {
-    "id": 42278,
-    "fecha": "01 de Dec del 2026 a las 04:50 PM",
-    "hora_utc": "2026-12-01 20:50",
-    "mensaje": "🔉Información :\n👉 Tenemos 35 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita",
-    "timestamp": 1796158225,
-    "timestamp_local": 1796158225
-  },
-  {
-    "id": 42277,
-    "fecha": "01 de Dec del 2026 a las 03:37 PM",
-    "hora_utc": "2026-12-01 19:37",
-    "mensaje": "🔉Información :\n👉 Tenemos 35 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita",
-    "timestamp": 1796153832,
-    "timestamp_local": 1796153832
-  },
-  {
-    "id": 42276,
-    "fecha": "01 de Dec del 2026 a las 02:21 PM",
-    "hora_utc": "2026-12-01 18:21",
-    "mensaje": "🔉Información.\n✅Se encuentra restablecido el circuito A110.",
-    "timestamp": 1796149276,
-    "timestamp_local": 1796149276
-  },
-  {
-    "id": 42274,
-    "fecha": "01 de Dec del 2026 a las 12:20 PM",
-    "hora_utc": "2026-12-01 16:20",
-    "mensaje": "🔉Información :\n👉 Tenemos 35 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
-    "timestamp": 1796142009,
-    "timestamp_local": 1796142009
-  },
-  {
-    "id": 42273,
-    "fecha": "01 de Dec del 2026 a las 11:09 AM",
-    "hora_utc": "2026-12-01 15:09",
-    "mensaje": "🔉Información.\n✅Se encuentra en fallo el circuito A110, se recorren las líneas para encontrar la avería.",
-    "timestamp": 1796137773,
-    "timestamp_local": 1796137773
-  },
-  {
-    "id": 42272,
-    "fecha": "01 de Dec del 2026 a las 10:02 AM",
-    "hora_utc": "2026-12-01 14:02",
-    "mensaje": "🔉Información :\n👉 Tenemos 35 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
-    "timestamp": 1796133764,
-    "timestamp_local": 1796133764
-  },
-  {
-    "id": 42270,
-    "fecha": "01 de Dec del 2026 a las 08:45 AM",
-    "hora_utc": "2026-12-01 12:45",
-    "mensaje": "🔉Información :\n👉  Continuamos con  25 MW servidos en la provincia .\n👉Se irán restableciendo paulatinamente los circuitos con más tiempo de afectación según las condiciones del SEN lo permita .",
-    "timestamp": 1796129123,
-    "timestamp_local": 1796129123
+    "timestamp": 1796231273,
+    "timestamp_local": 1796231273
   }
 ]
