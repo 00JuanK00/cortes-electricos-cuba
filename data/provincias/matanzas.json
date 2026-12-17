@@ -1,5 +1,37 @@
 [
   {
+    "id": 41253,
+    "fecha": "17 de Dec del 2026 a las 05:03 AM",
+    "hora_utc": "2026-12-17 09:03",
+    "mensaje": "__Presentamos 76 MW de afectación en la provincia por déficit de capacidad de generación.__",
+    "timestamp": 1797498223,
+    "timestamp_local": 1797498223
+  },
+  {
+    "id": 41252,
+    "fecha": "17 de Dec del 2026 a las 03:23 AM",
+    "hora_utc": "2026-12-17 07:23",
+    "mensaje": "__Presentamos 77 MW de afectación en la provincia por déficit de capacidad de generación.__",
+    "timestamp": 1797492215,
+    "timestamp_local": 1797492215
+  },
+  {
+    "id": 41251,
+    "fecha": "17 de Dec del 2026 a las 12:25 AM",
+    "hora_utc": "2026-12-17 04:25",
+    "mensaje": "CON SERVICIO\n\n**CIRCUITO 501 Colón 110kV**",
+    "timestamp": 1797481525,
+    "timestamp_local": 1797481525
+  },
+  {
+    "id": 41249,
+    "fecha": "17 de Dec del 2026 a las 12:18 AM",
+    "hora_utc": "2026-12-17 04:18",
+    "mensaje": "__En este momento tenemos afectados por déficit de capacidad de generación 95 MW.__",
+    "timestamp": 1797481123,
+    "timestamp_local": 1797481123
+  },
+  {
     "id": 41248,
     "fecha": "16 de Dec del 2026 a las 10:38 PM",
     "hora_utc": "2026-12-17 02:38",
@@ -110,45 +142,5 @@
     "mensaje": "CON SERVICIO\n__\n**CIRCUITO 5170 Varadero 110kV**__",
     "timestamp": 1797436306,
     "timestamp_local": 1797436306
-  },
-  {
-    "id": 41233,
-    "fecha": "16 de Dec del 2026 a las 11:01 AM",
-    "hora_utc": "2026-12-16 15:01",
-    "mensaje": "‼️Situación del SEN para el 16 de diciembre de 2026‼️.\n\n⚠️Ayer se afectó el servicio por déficit de capacidad durante las 24 horas y se mantuvo la afectación durante todo el horario de la madrugada. La máxima afectación por déficit de capacidad de generación en el día de ayer fue de 1 679 MW a las 18:50 horas.\n\n🌞La producción de energía de los  parques solares fotovoltaicos fue de 3 679 MWh, con 572 MW como máxima potencia entregada en el horario de la media.\n\n📍La disponibilidad del SEN a las 06:00 horas es de 1 065 MW, la demanda 1 980 MW con 916 MW afectados. En el horario de la media se estima una afectación de 1 200 MW.\n\n⚒️Se encuentran en avería la unidad 8 de la CTE Mariel, la unidad 1 de la CTE Santa Cruz, la unidad 2 de la CTE Felton y la unidad 6 de la CTE Renté. Se encuentran en mantenimiento la unidad 4 de la CTE Cienfuegos, la unidad 5 de la CTE Nuevitas y la unidad 5 de la CTE Renté. \n\n👉🏻Las limitaciones en la generación térmica son de 432 MW.\n\n📈Se estima para el horario de máxima demanda una disponibilidad de 1 065 MW con una demanda máxima de\n2 750 MW, para un déficit de 1 685 MW, por lo que de mantenerse las condiciones previstas se pronostica una afectación de 1 715 MW en este horario.\n\nUNE-MINEM",
-    "timestamp": 1797433275,
-    "timestamp_local": 1797433275
-  },
-  {
-    "id": 41232,
-    "fecha": "16 de Dec del 2026 a las 10:23 AM",
-    "hora_utc": "2026-12-16 14:23",
-    "mensaje": "CON SERVICIO\n\n🔌 Circuito 4220 que da servicio a Fines, Coliseo, Lagunilla, Ponce, Picadora A Maceo, San Miguel.",
-    "timestamp": 1797431036,
-    "timestamp_local": 1797431036
-  },
-  {
-    "id": 41231,
-    "fecha": "16 de Dec del 2026 a las 10:08 AM",
-    "hora_utc": "2026-12-16 14:08",
-    "mensaje": "Nos mantenemos con 73 MW en la provincia de déficit de capacidad de generación.",
-    "timestamp": 1797430125,
-    "timestamp_local": 1797430125
-  },
-  {
-    "id": 41230,
-    "fecha": "16 de Dec del 2026 a las 10:07 AM",
-    "hora_utc": "2026-12-16 14:07",
-    "mensaje": "Se reportan averías en los siguientes circuitos:\n\n* Perico, Máximo Gómez,  se afectan  281 clientes\n*Jovellanos, Indio Hatuey,   se afectan 1484 clientes.",
-    "timestamp": 1797430047,
-    "timestamp_local": 1797430047
-  },
-  {
-    "id": 41229,
-    "fecha": "16 de Dec del 2026 a las 09:40 AM",
-    "hora_utc": "2026-12-16 13:40",
-    "mensaje": "CON SERVICIO\n\nCircuito 4604 que da servicio a Martí-Itabo-Hoyo Colorado.",
-    "timestamp": 1797428420,
-    "timestamp_local": 1797428420
   }
 ]
