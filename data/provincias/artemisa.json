@@ -1,5 +1,21 @@
 [
   {
+    "id": 40076,
+    "fecha": "17 de Dec del 2026 a las 10:50 AM",
+    "hora_utc": "2026-12-17 14:50",
+    "mensaje": "🚨 Afectada la subestación del Capricho por salidero de aceite en el transformador🚨",
+    "timestamp": 1797519021,
+    "timestamp_local": 1797519021
+  },
+  {
+    "id": 40075,
+    "fecha": "17 de Dec del 2026 a las 07:17 AM",
+    "hora_utc": "2026-12-17 11:17",
+    "mensaje": "📌 Circuitos afectados por déficit de generación en la provincia : \n\n➡️ S-20, 4 Caminos y Martí de San Cristóbal\n➡️1580 de Alquízar manipulado\n➡️Quiebra Hacha\n➡️246 de Bahía Honda manipulado\n➡️341 de San Cristóbal\n➡️A1270 de Artemisa\n➡️1940 de San Antonio\n➡️ Fabrica de carretas de Güira de Melena \n➡️Bauta Nueva\n➡️Cárcel de Guanajay \n➡️Beliert de Guanajay \n\n\n👉 Tenemos una afectación de 66MW",
+    "timestamp": 1797506235,
+    "timestamp_local": 1797506235
+  },
+  {
     "id": 40074,
     "fecha": "16 de Dec del 2026 a las 08:29 PM",
     "hora_utc": "2026-12-17 00:29",
@@ -142,21 +158,5 @@
     "mensaje": "📌 Circuito 246 de Bahía Honda en falla, pendiente a recorrer.📌",
     "timestamp": 1797112801,
     "timestamp_local": 1797112801
-  },
-  {
-    "id": 40055,
-    "fecha": "12 de Dec del 2026 a las 05:59 PM",
-    "hora_utc": "2026-12-12 21:59",
-    "mensaje": "🚨 Afectado por déficit de generación :\n➡️ Cárcel y Guanajay 4000.",
-    "timestamp": 1797112789,
-    "timestamp_local": 1797112789
-  },
-  {
-    "id": 40054,
-    "fecha": "12 de Dec del 2026 a las 12:32 PM",
-    "hora_utc": "2026-12-12 16:32",
-    "mensaje": "🚨 Afectado por deficit de generación\n\n\n➡️ Candelaria y Soroa\n\n‼️ Tenemos una afectación de 102MW‼️",
-    "timestamp": 1797093157,
-    "timestamp_local": 1797093157
   }
 ]
