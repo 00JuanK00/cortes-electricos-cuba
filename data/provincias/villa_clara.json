@@ -1,5 +1,45 @@
 [
   {
+    "id": 65110,
+    "fecha": "17 de Dec del 2026 a las 07:36 PM",
+    "hora_utc": "2026-12-17 23:36",
+    "mensaje": "💡Restablecido el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara:\n👉Cto 28 Monumento Che\n👉Cto 168 Condado- XX Aniversario",
+    "timestamp": 1797550597,
+    "timestamp_local": 1797550597
+  },
+  {
+    "id": 65109,
+    "fecha": "17 de Dec del 2026 a las 06:42 PM",
+    "hora_utc": "2026-12-17 22:42",
+    "mensaje": "⚡La provincia presenta 5 averías primarias:\n➡️ Cto 57 Motembo del municipio Corralillo, afectado por transformador dañado en la subestación.\n➡️Cto 150 del municipio Manicaragua, afectado de forma parcial, ramal Rodeo. Pendiente a recorrer.\n➡️Línea 108 por 33KV afectada de forma parcial. Pendiente a recorrer.\n➡️ Cto 78 Jutiero, del municipio Camajuaní. Se estudian las causas. (La línea se encuentra afectada por déficit de capacidad de generación)\n➡️Cto 146 Elevado Aeropuerto, del municipio Santa Clara, se estudian las causas.",
+    "timestamp": 1797547376,
+    "timestamp_local": 1797547376
+  },
+  {
+    "id": 65108,
+    "fecha": "17 de Dec del 2026 a las 06:42 PM",
+    "hora_utc": "2026-12-17 22:42",
+    "mensaje": "🕕Actualización del servicio eléctrico.\n✍️El déficit de capacidad de generación en estos momentos es de 211 MW.\n✍️En el momento de esta nota, se mantienen afectados 144 circuitos.\n✍️ Cuenta con 491 afectaciones por averías secundarias y de servicio:\n🔸 Caibarién (22)\n🔸 Camajuaní (6)\n🔸 Cifuentes (9)\n🔸 Corralillo (4)\n🔸 Encrucijada (15)\n🔸 Manicaragua (9)\n🔸 Placetas (14)\n🔸 Quemado (2)\n🔸 Ranchuelo (14)\n🔸 Remedios (11)\n🔸 Sagua (44)\n🔸 Santa Clara (316)\n🔸 Santo Domingo (25)\n🛠️Se encuentran 3 averías en vías de solución.\n🛠️Pendientes a solucionar por el área técnica 109.",
+    "timestamp": 1797547359,
+    "timestamp_local": 1797547359
+  },
+  {
+    "id": 65107,
+    "fecha": "17 de Dec del 2026 a las 05:42 PM",
+    "hora_utc": "2026-12-17 21:42",
+    "mensaje": "Afectados 188 MW en la provincia, demanda máxima a apagar en estos momentos.",
+    "timestamp": 1797543777,
+    "timestamp_local": 1797543777
+  },
+  {
+    "id": 65106,
+    "fecha": "17 de Dec del 2026 a las 05:01 PM",
+    "hora_utc": "2026-12-17 21:01",
+    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara:\n👉Cto 30  y 193 Santa Clara Industrial",
+    "timestamp": 1797541265,
+    "timestamp_local": 1797541265
+  },
+  {
     "id": 65105,
     "fecha": "17 de Dec del 2026 a las 04:48 PM",
     "hora_utc": "2026-12-17 20:48",
@@ -43,7 +83,7 @@
     "id": 65100,
     "fecha": "17 de Dec del 2026 a las 04:02 PM",
     "hora_utc": "2026-12-17 20:02",
-    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Manicaragua:\n👉Ctos 108 y 110 La Piedra\n👉Cto 111 Mataguá",
+    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Manicaragua:\n👉Ctos 108 y 110 La Piedra\n👉Cto 111 Mataguá\n🔹Municipio Santa Clara:\n👉Ctos 1, 2 y 3 Consejo- Centro",
     "timestamp": 1797537763,
     "timestamp_local": 1797537763
   },
@@ -67,7 +107,7 @@
     "id": 65097,
     "fecha": "17 de Dec del 2026 a las 02:53 PM",
     "hora_utc": "2026-12-17 18:53",
-    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara:\n👉Cto 16 Cubanacán\n👉Ctos 23 y 130 La Ceniza\n👉Cto 42 Manajanabo\n🔹Municipio Placetas:\n👉Cto 139 Miller\n👉Cto 190 Oliver\n👉Cto 106 Falcón",
+    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara:\n👉Cto 16 Cubanacán\n👉Ctos 23 y 130 La Ceniza\n👉Cto 42 Manajanabo\n🔹Municipio Placetas:\n👉Cto 139 Miller\n👉Cto 190 Oliver\n👉Cto 106 Falcón\n🔹Municipio Santa Clara:\n👉Cto 162  Santa Clara Industrial\n👉Cto 39 (Sandino)",
     "timestamp": 1797533601,
     "timestamp_local": 1797533601
   },
@@ -118,45 +158,5 @@
     "mensaje": "⚠️Afectado el servicio eléctrico en el siguiente circuito:\n🔹Municipio Santa Clara:\n👉Cto 4 Consejo- Centro",
     "timestamp": 1797528638,
     "timestamp_local": 1797528638
-  },
-  {
-    "id": 65090,
-    "fecha": "17 de Dec del 2026 a las 01:29 PM",
-    "hora_utc": "2026-12-17 17:29",
-    "mensaje": "💡Restablecido el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara:\n👉Ctos 1 y 2 Consejo- Centro",
-    "timestamp": 1797528597,
-    "timestamp_local": 1797528597
-  },
-  {
-    "id": 65089,
-    "fecha": "17 de Dec del 2026 a las 12:37 PM",
-    "hora_utc": "2026-12-17 16:37",
-    "mensaje": "⚡La provincia presenta 5 averías primarias:\n➡️ Cto 57 Motembo del municipio Corralillo, afectado por transformador dañado en la subestación.\n➡️Cto 150 del municipio Manicaragua, afectado de forma parcial, ramal Rodeo. Pendiente a recorrer.\n➡️Línea 108 por 33KV afectada de forma parcial. Pendiente a recorrer.\n➡️ Cto 78 Jutiero, del municipio Camajuaní. Se estudian las causas. (La línea se encuentra afectada por déficit de capacidad de generación)\n➡️Cto 146 Elevado Aeropuerto, del municipio Santa Clara, se estudian las causas.",
-    "timestamp": 1797525442,
-    "timestamp_local": 1797525442
-  },
-  {
-    "id": 65088,
-    "fecha": "17 de Dec del 2026 a las 12:32 PM",
-    "hora_utc": "2026-12-17 16:32",
-    "mensaje": "💡Restablecido el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Sagua:\n👉Ctos 43, 51 Sagua\n🔹Municipio Santa Clara:\n👉Cto 144 Camacho\n👉Cto 27 Maleza",
-    "timestamp": 1797525148,
-    "timestamp_local": 1797525148
-  },
-  {
-    "id": 65087,
-    "fecha": "17 de Dec del 2026 a las 12:31 PM",
-    "hora_utc": "2026-12-17 16:31",
-    "mensaje": "🕕Actualización del servicio eléctrico.\n✍️El déficit de capacidad de generación en estos momentos es de 153 MW.\n✍️En el momento de esta nota, se mantienen afectados 90 circuitos.\n✍️ Cuenta con 491 afectaciones por averías secundarias y de servicio:\n🔸 Caibarién (22)\n🔸 Camajuaní (6)\n🔸 Cifuentes (9)\n🔸 Corralillo (4)\n🔸 Encrucijada (15)\n🔸 Manicaragua (9)\n🔸 Placetas (14)\n🔸 Quemado (2)\n🔸 Ranchuelo (14)\n🔸 Remedios (11)\n🔸 Sagua (44)\n🔸 Santa Clara (316)\n🔸 Santo Domingo (25)\n🛠️Se encuentran 3 averías en vías de solución.\n🛠️Pendientes a solucionar por el área técnica 109.",
-    "timestamp": 1797525084,
-    "timestamp_local": 1797525084
-  },
-  {
-    "id": 65086,
-    "fecha": "17 de Dec del 2026 a las 12:09 PM",
-    "hora_utc": "2026-12-17 16:09",
-    "mensaje": "💡Restablecido el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Sagua:\n👉Cto 48 Finalet\n👉Ctos 46 y 128 Sitiecito\n👉Cto 154 Batey Héctor Rodríguez\n 👉Cto 136 Electroquímica",
-    "timestamp": 1797523744,
-    "timestamp_local": 1797523744
   }
 ]
