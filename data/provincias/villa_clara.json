@@ -1,5 +1,85 @@
 [
   {
+    "id": 65307,
+    "fecha": "20 de Dec del 2026 a las 02:03 AM",
+    "hora_utc": "2026-12-20 06:03",
+    "mensaje": "Afectados 87 MW en la provincia, demanda máxima a apagar en estos momentos.",
+    "timestamp": 1797746625,
+    "timestamp_local": 1797746625
+  },
+  {
+    "id": 65306,
+    "fecha": "20 de Dec del 2026 a las 12:20 AM",
+    "hora_utc": "2026-12-20 04:20",
+    "mensaje": "💡Restablecido el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara:\n👉Cto 5 Dobarganes\n👉Cto 17 Subplanta",
+    "timestamp": 1797740449,
+    "timestamp_local": 1797740449
+  },
+  {
+    "id": 65305,
+    "fecha": "20 de Dec del 2026 a las 12:05 AM",
+    "hora_utc": "2026-12-20 04:05",
+    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara: \n👉Cto 166 Condado\n👉Cto 169 Condado",
+    "timestamp": 1797739502,
+    "timestamp_local": 1797739502
+  },
+  {
+    "id": 65304,
+    "fecha": "20 de Dec del 2026 a las 12:03 AM",
+    "hora_utc": "2026-12-20 04:03",
+    "mensaje": "⚠️Afectado el servicio eléctrico en el siguiente circuito:\n🔹Municipio Santa Clara:\n👉 Cto 31 SC Industrial",
+    "timestamp": 1797739390,
+    "timestamp_local": 1797739390
+  },
+  {
+    "id": 65303,
+    "fecha": "20 de Dec del 2026 a las 12:02 AM",
+    "hora_utc": "2026-12-20 04:02",
+    "mensaje": "💡Restablecido el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara:\n👉 Ctos 30 y 193 SC Industrial\n👉 Cto 132 SC Industrial\n👉 Cto 162 SC Industrial\n👉Cto 39 Sandino",
+    "timestamp": 1797739334,
+    "timestamp_local": 1797739334
+  },
+  {
+    "id": 65302,
+    "fecha": "19 de Dec del 2026 a las 11:59 PM",
+    "hora_utc": "2026-12-20 03:59",
+    "mensaje": "⚡La provincia presenta 3 averías primarias:\n➡️ Cto 57 Motembo del Municipio Corralillo, afectado por transformador dañado en la subestación.\n➡️Cto 150 del Municipio Manicaragua, afectado de forma parcial, ramal Rodeo.\n➡️Afectada por avería la Línea 1210 afectando las localidades Yabre y La Sierra.",
+    "timestamp": 1797739199,
+    "timestamp_local": 1797739199
+  },
+  {
+    "id": 65301,
+    "fecha": "19 de Dec del 2026 a las 11:59 PM",
+    "hora_utc": "2026-12-20 03:59",
+    "mensaje": "🕛Actualización del servicio eléctrico.\n✍️El déficit de capacidad de generación en estos momentos es de 97 MW.\n✍️En el momento de esta nota, se mantienen afectados 152 circuitos.\n✍️ Cuenta con 628 afectaciones por averías secundarias y de servicio:\n🔸 Caibarién (24)\n🔸 Camajuaní (1)\n🔸 Cifuentes (4)\n🔸 Corralillo (12)\n🔸 Encrucijada (24)\n🔸 Manicaragua (27)\n🔸 Placetas (19)\n🔸 Quemado (4)\n🔸 Ranchuelo (14)\n🔸 Remedios (18)\n🔸 Sagua (30)\n🔸 Santa Clara (306)\n🔸 Santo Domingo (33)\n🛠️Se encuentran 2 averías en vías de solución.\n🛠️Pendientes a solucionar por el área técnica 108.",
+    "timestamp": 1797739141,
+    "timestamp_local": 1797739141
+  },
+  {
+    "id": 65300,
+    "fecha": "19 de Dec del 2026 a las 11:51 PM",
+    "hora_utc": "2026-12-20 03:51",
+    "mensaje": "💡Restablecido el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara:\n👉Ctos 1, 2 Consejo- Centro",
+    "timestamp": 1797738710,
+    "timestamp_local": 1797738710
+  },
+  {
+    "id": 65299,
+    "fecha": "19 de Dec del 2026 a las 11:42 PM",
+    "hora_utc": "2026-12-20 03:42",
+    "mensaje": "💡Restablecido el servicio eléctrico en el siguiente circuito:\n🔹Municipio Santa Clara:\n👉Cto 144 Camacho",
+    "timestamp": 1797738171,
+    "timestamp_local": 1797738171
+  },
+  {
+    "id": 65298,
+    "fecha": "19 de Dec del 2026 a las 10:09 PM",
+    "hora_utc": "2026-12-20 02:09",
+    "mensaje": "Actualización del servicio eléctrico en la provincia.\n👉En este momento la afectación por déficit de capacidad de generación es de 102 MW, demanda máxima posible a apagar en estos momentos.\n👉De los circuitos apagables se mantienen afectados 152.\n👉Cuenta con 515 afectaciones por averías secundarias y de servicio.",
+    "timestamp": 1797732555,
+    "timestamp_local": 1797732555
+  },
+  {
     "id": 65296,
     "fecha": "19 de Dec del 2026 a las 08:41 PM",
     "hora_utc": "2026-12-20 00:41",
@@ -62,101 +142,5 @@
     "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara\n👉Cto 24 Planta Asfalto\n👉Cto 146 Elevado Aeropuerto\n👉Cto 25 Los Güiros\n👉Cto 35 Biotecnología\n👉Cto 22 Construcciones Textiles",
     "timestamp": 1797715487,
     "timestamp_local": 1797715487
-  },
-  {
-    "id": 65288,
-    "fecha": "19 de Dec del 2026 a las 05:09 PM",
-    "hora_utc": "2026-12-19 21:09",
-    "mensaje": "⚠️Afectado el servicio eléctrico en el siguiente circuito:\n🔹Municipio Santa Clara\n👉Cto 1 Consejo- Centro",
-    "timestamp": 1797714576,
-    "timestamp_local": 1797714576
-  },
-  {
-    "id": 65287,
-    "fecha": "19 de Dec del 2026 a las 04:12 PM",
-    "hora_utc": "2026-12-19 20:12",
-    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Caibarién:\n👉 Cto 61\n👉Cto 183 Van Troy",
-    "timestamp": 1797711138,
-    "timestamp_local": 1797711138
-  },
-  {
-    "id": 65286,
-    "fecha": "19 de Dec del 2026 a las 04:11 PM",
-    "hora_utc": "2026-12-19 20:11",
-    "mensaje": "💡Restablecido el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Caibarién:\n👉 Cto 62\n👉Cto 182  Van Troy\n🔹Municipio Remedios:\n👉Ctos 69 y 70 Zuluetas\n👉Cto 143 Batey Heriberto Duquezne \n👉Cto 71 Buena Vista",
-    "timestamp": 1797711065,
-    "timestamp_local": 1797711065
-  },
-  {
-    "id": 65285,
-    "fecha": "19 de Dec del 2026 a las 04:05 PM",
-    "hora_utc": "2026-12-19 20:05",
-    "mensaje": "Actualización del servicio eléctrico en la provincia.\n👉En este momento la afectación por déficit de capacidad de generación es de 120 MW, demanda máxima posible a apagar en estos momentos.\n👉De los circuitos apagables se mantienen afectados 152.\n👉Cuenta con 517 afectaciones por averías secundarias y de servicio.",
-    "timestamp": 1797710712,
-    "timestamp_local": 1797710712
-  },
-  {
-    "id": 65284,
-    "fecha": "19 de Dec del 2026 a las 03:37 PM",
-    "hora_utc": "2026-12-19 19:37",
-    "mensaje": "💡Restablecido el servicio eléctrico en el siguiente circuito:\n🔹Municipio Santa Clara:\n👉Cto 166 Condado",
-    "timestamp": 1797709063,
-    "timestamp_local": 1797709063
-  },
-  {
-    "id": 65283,
-    "fecha": "19 de Dec del 2026 a las 03:30 PM",
-    "hora_utc": "2026-12-19 19:30",
-    "mensaje": "💡Restablecido el servicio eléctrico en el siguiente circuito:\n🔹Municipio Santa Clara:\n👉Cto 169 Condado",
-    "timestamp": 1797708602,
-    "timestamp_local": 1797708602
-  },
-  {
-    "id": 65282,
-    "fecha": "19 de Dec del 2026 a las 03:29 PM",
-    "hora_utc": "2026-12-19 19:29",
-    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara:\n👉Cto 170 José Martí\n👉Cto 171 Los Caneyes",
-    "timestamp": 1797708573,
-    "timestamp_local": 1797708573
-  },
-  {
-    "id": 65281,
-    "fecha": "19 de Dec del 2026 a las 03:26 PM",
-    "hora_utc": "2026-12-19 19:26",
-    "mensaje": "💡Restablecido el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Sagua\n👉Ctos 50 y 147 Villa Alegre",
-    "timestamp": 1797708360,
-    "timestamp_local": 1797708360
-  },
-  {
-    "id": 65280,
-    "fecha": "19 de Dec del 2026 a las 02:43 PM",
-    "hora_utc": "2026-12-19 18:43",
-    "mensaje": "💡Restablecido el servicio eléctrico en el siguiente circuito:\n🔹Municipio Santa Clara:\n👉 Cto 31 SC Industrial",
-    "timestamp": 1797705838,
-    "timestamp_local": 1797705838
-  },
-  {
-    "id": 65279,
-    "fecha": "19 de Dec del 2026 a las 02:19 PM",
-    "hora_utc": "2026-12-19 18:19",
-    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Ranchuelo: \n👉Ctos 148 y 149 San Juan\n👉Cto 91 Batey Osvaldo Herrera\n👉Cto 181 Batey Ifraín Alfonso",
-    "timestamp": 1797704389,
-    "timestamp_local": 1797704389
-  },
-  {
-    "id": 65278,
-    "fecha": "19 de Dec del 2026 a las 02:12 PM",
-    "hora_utc": "2026-12-19 18:12",
-    "mensaje": "Actualización del servicio eléctrico en la provincia.\n👉En este momento la afectación por déficit de capacidad de generación es de 115 MW, demanda máxima posible a apagar en estos momentos.\n👉De los circuitos apagables se mantienen afectados 152.\n👉Cuenta con 501 afectaciones por averías secundarias y de servicio.",
-    "timestamp": 1797703954,
-    "timestamp_local": 1797703954
-  },
-  {
-    "id": 65277,
-    "fecha": "19 de Dec del 2026 a las 01:44 PM",
-    "hora_utc": "2026-12-19 17:44",
-    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Corralillo:\n👉Cto 55 Rancho Veloz\n🔹Municipio Quemado:\n👉 Cto 196 Batey Panchito Gómez Toro",
-    "timestamp": 1797702277,
-    "timestamp_local": 1797702277
   }
 ]
