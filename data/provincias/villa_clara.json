@@ -1,5 +1,37 @@
 [
   {
+    "id": 65296,
+    "fecha": "19 de Dec del 2026 a las 08:41 PM",
+    "hora_utc": "2026-12-20 00:41",
+    "mensaje": "Actualización del servicio eléctrico en la provincia.\n👉En este momento la afectación por déficit de capacidad de generación es de 122 MW, demanda máxima posible a apagar en estos momentos.\n👉De los circuitos apagables se mantienen afectados 152.\n👉Cuenta con 515 afectaciones por averías secundarias y de servicio.",
+    "timestamp": 1797727305,
+    "timestamp_local": 1797727305
+  },
+  {
+    "id": 65295,
+    "fecha": "19 de Dec del 2026 a las 08:08 PM",
+    "hora_utc": "2026-12-20 00:08",
+    "mensaje": "⚡Afectado por avería el circuito 14 Maleza a la hora de restablecer el servicio, por presentar puente primario partido por rama de árbol en cortocircuito intenso.",
+    "timestamp": 1797725328,
+    "timestamp_local": 1797725328
+  },
+  {
+    "id": 65294,
+    "fecha": "19 de Dec del 2026 a las 07:56 PM",
+    "hora_utc": "2026-12-19 23:56",
+    "mensaje": "💡Restablecido el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara:\n👉Cto 6 Vigía\n👉Cto 34 Sabana Rebacadero",
+    "timestamp": 1797724595,
+    "timestamp_local": 1797724595
+  },
+  {
+    "id": 65293,
+    "fecha": "19 de Dec del 2026 a las 06:38 PM",
+    "hora_utc": "2026-12-19 22:38",
+    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Remedios:\n👉Cto 152 \n👉Ctos 69 y 70 Zuluetas\n👉Cto 143 Batey Heriberto Duquezne \n👉Cto 71 Buena Vista",
+    "timestamp": 1797719883,
+    "timestamp_local": 1797719883
+  },
+  {
     "id": 65292,
     "fecha": "19 de Dec del 2026 a las 06:13 PM",
     "hora_utc": "2026-12-19 22:13",
@@ -126,37 +158,5 @@
     "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Corralillo:\n👉Cto 55 Rancho Veloz\n🔹Municipio Quemado:\n👉 Cto 196 Batey Panchito Gómez Toro",
     "timestamp": 1797702277,
     "timestamp_local": 1797702277
-  },
-  {
-    "id": 65276,
-    "fecha": "19 de Dec del 2026 a las 12:49 PM",
-    "hora_utc": "2026-12-19 16:49",
-    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Camajuaní:\n👉Ctos 73 y 156",
-    "timestamp": 1797698946,
-    "timestamp_local": 1797698946
-  },
-  {
-    "id": 65275,
-    "fecha": "19 de Dec del 2026 a las 12:36 PM",
-    "hora_utc": "2026-12-19 16:36",
-    "mensaje": "⚡Afectado por emergencia el circuito 144 Camacho por presentar cables primarios partidos.",
-    "timestamp": 1797698167,
-    "timestamp_local": 1797698167
-  },
-  {
-    "id": 65274,
-    "fecha": "19 de Dec del 2026 a las 12:17 PM",
-    "hora_utc": "2026-12-19 16:17",
-    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Santa Clara:\n👉 Ctos 30 y 193 SC Industrial\n🔹Municipio Placetas:\n👉Ctos 101 y 145 Cumbre",
-    "timestamp": 1797697074,
-    "timestamp_local": 1797697074
-  },
-  {
-    "id": 65273,
-    "fecha": "19 de Dec del 2026 a las 12:07 PM",
-    "hora_utc": "2026-12-19 16:07",
-    "mensaje": "⚠️Afectado el servicio eléctrico en los siguientes circuitos:\n🔹Municipio Sagua\n👉Ctos 43 y 51",
-    "timestamp": 1797696433,
-    "timestamp_local": 1797696433
   }
 ]
