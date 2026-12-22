@@ -1,5 +1,37 @@
 [
   {
+    "id": 22857,
+    "fecha": "22 de Dec del 2026 a las 06:41 AM",
+    "hora_utc": "2026-12-22 10:41",
+    "mensaje": "Circuitos afectados:                                                                                                                                                                                                                                                    TK1 Edificios de Buena Vista\nTK6 Calle Cuba y zona sur de Buena Vista\nTK12 Las 40 y Nuevo Sosa\nTK24 Reparto Santo Domingo\nTK26 Circunvalación Sur hasta La Larga",
+    "timestamp": 1797936076,
+    "timestamp_local": 1797936076
+  },
+  {
+    "id": 22856,
+    "fecha": "22 de Dec del 2026 a las 06:35 AM",
+    "hora_utc": "2026-12-22 10:35",
+    "mensaje": "⚡Circuitos con servicio eléctrico                                                                                TK106 Palancón, Buena Vista\nTK2 Bonachea\nTK5 Buena Vista, Los Pinos\nTK18 Las 40, Sosa\nCircuito 33 Kv: 6220\nTK61 La Yaya\nTK58 La Calera\nTK62 Lora\nTK63 Lora\nTJ95 Poblado Menéndez\n6220 Carúpano, La Salina y La Playa",
+    "timestamp": 1797935734,
+    "timestamp_local": 1797935734
+  },
+  {
+    "id": 22855,
+    "fecha": "22 de Dec del 2026 a las 02:26 AM",
+    "hora_utc": "2026-12-22 06:26",
+    "mensaje": "Con servicio los siguientes circuitos:                                                                          TK1 Edificios de Buena Vista\nTK6 Calle Cuba y zona sur de Buena Vista\nTK12 Las 40 y Nuevo Sosa\nTK24 Reparto Santo Domingo\nTK26 Circunvalación Sur hasta La Larga",
+    "timestamp": 1797920780,
+    "timestamp_local": 1797920780
+  },
+  {
+    "id": 22854,
+    "fecha": "22 de Dec del 2026 a las 12:27 AM",
+    "hora_utc": "2026-12-22 04:27",
+    "mensaje": "Se restablece el servicio eléctrico al circuito Tk9 Aguilera",
+    "timestamp": 1797913639,
+    "timestamp_local": 1797913639
+  },
+  {
     "id": 22853,
     "fecha": "21 de Dec del 2026 a las 10:27 PM",
     "hora_utc": "2026-12-22 02:27",
@@ -118,37 +150,5 @@
     "mensaje": "🛠Se declara en avería el **Circuito 33 Kv: 4220\n**TK28 La Guinea\nTK52 Covarrubias\nTK31 Pueblo Manatí\nTK33 Pueblo Manatí\nTK34 Pueblo Manatí",
     "timestamp": 1797870308,
     "timestamp_local": 1797870308
-  },
-  {
-    "id": 22837,
-    "fecha": "21 de Dec del 2026 a las 12:04 PM",
-    "hora_utc": "2026-12-21 16:04",
-    "mensaje": "🔹Las averías pueden ser:\n\n➡️Primarias: Afecta un volumen grande de población pues son las líneas de distribución a 13.8 kV y puede afectar varias manzanas, incluso repartos completos.\n\n➡️Secundarias: Afecta a todos los clientes que se alimenten del mismo transformador, puede afectar una o varias cuadras.\n\n➡️De servicio: Afectan 1 solo cliente o instalación generalmente producto a daños en la acometida, metro contador, etc.).",
-    "timestamp": 1797869072,
-    "timestamp_local": 1797869072
-  },
-  {
-    "id": 22836,
-    "fecha": "21 de Dec del 2026 a las 10:34 AM",
-    "hora_utc": "2026-12-21 14:34",
-    "mensaje": "🔊Se les informa a los clientes de los siguientes circuitos que se encuentran en avería.\nTK99 Santa Marías\nTK98 San Manuel, La Pedrera\nTK83 Las Maboas",
-    "timestamp": 1797863663,
-    "timestamp_local": 1797863663
-  },
-  {
-    "id": 22835,
-    "fecha": "21 de Dec del 2026 a las 10:10 AM",
-    "hora_utc": "2026-12-21 14:10",
-    "mensaje": "🔔Al cierre de las 9:30 AM del día 21/12/2026 se registran en la provincia un total de 492 interrupciones, de ellas 291pendientes y 190 pendientes por solución.\n♦️Interrupciones pendientes por municipios:\n-Amancio: (21)\n-Jobabo: (10)\n-Colombia: (4)\n-Puerto Padre: (138)\n-Menéndez: (3)\n-Majibacoa: (26)\n-Las Tunas: (97)\n-Manatí: (3)\n🔔Se registra un total de 148 transformadores dañados, de ellos 49 en el sector estatal y 99 en el sector residencial los cuales se encuentran en los municipios siguientes:\n-Amancio:(6)\n-Jobabo: (2)\n-Colombia: (5)\n-Puerto Padre: (24)\n-Menéndez: (14)\n-Manatí: (2)\n-Majibacoa: (1)\n- Las Tunas: (45)",
-    "timestamp": 1797862244,
-    "timestamp_local": 1797862244
-  },
-  {
-    "id": 22834,
-    "fecha": "21 de Dec del 2026 a las 09:53 AM",
-    "hora_utc": "2026-12-21 13:53",
-    "mensaje": "🔔En estos momentos se encuentran servidos 38 MW en la provincia .",
-    "timestamp": 1797861194,
-    "timestamp_local": 1797861194
   }
 ]
