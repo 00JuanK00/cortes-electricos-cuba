@@ -1,5 +1,21 @@
 [
   {
+    "id": 22974,
+    "fecha": "25 de Dec del 2026 a las 12:59 AM",
+    "hora_utc": "2026-12-25 04:59",
+    "mensaje": "Cerrado el déficit en la provincia , el circuito 6300 continúa en avería.",
+    "timestamp": 1798174795,
+    "timestamp_local": 1798174795
+  },
+  {
+    "id": 22973,
+    "fecha": "24 de Dec del 2026 a las 11:24 PM",
+    "hora_utc": "2026-12-25 03:24",
+    "mensaje": "Se restablece el servicio a los circuitos:\nTK59 Vedado 3\nTK67 Porcino\nTK68 Vedado 6\nTK69 Transporte \nTK70 Transporte\nTK53 La Morena y el Malecón",
+    "timestamp": 1798169051,
+    "timestamp_local": 1798169051
+  },
+  {
     "id": 22972,
     "fecha": "24 de Dec del 2026 a las 10:44 PM",
     "hora_utc": "2026-12-25 02:44",
@@ -134,13 +150,5 @@
     "mensaje": "Se afecta el servicio eléctrico a los siguientes circuitos:\nTK99 Santa Marías\nTK98 San Manuel, La Pedrera\nTK93 Batey Delicias\nTK31 Pueblo Manatí\nTK33 Pueblo Manatí\nCircuito 33 Kv: 6305\nTK41 Calixto\nTK40 Vista Alegre\nTK42 Gastón y Arroyo Muerto\nTK45 La Ceiba\nTK43 Las Parras, Omaja y Cañada Honda\nTK44 Vivienda",
     "timestamp": 1798141482,
     "timestamp_local": 1798141482
-  },
-  {
-    "id": 22954,
-    "fecha": "24 de Dec del 2026 a las 03:41 PM",
-    "hora_utc": "2026-12-24 19:41",
-    "mensaje": "Se afecta el servicio a los siguientes circuitos:                            \nTk18 Rpto Velázquez-Las 40                               \nTk 25 4 camino                                                              \nTk1 Edificios Rto Santos                                              \nTk12 Las 40                                                                    \nTk9 Aguilera                                                                   \nTk27 La Victoria                                                            \nTk6 Zona sur de B.Vista                                               \nTk24 Sto Domingo                                                        \nTk53 La Morena-Malecón",
-    "timestamp": 1798141282,
-    "timestamp_local": 1798141282
   }
 ]
