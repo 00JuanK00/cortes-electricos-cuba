@@ -1,9 +1,65 @@
 [
   {
+    "id": 23204,
+    "fecha": "31 de Dec del 2026 a las 09:36 PM",
+    "hora_utc": "2027-01-01 01:36",
+    "mensaje": "**Actualización de afectaciones por déficit de generación**\n━━━━━━━━━━━━━━━━━━━━\n**En estos momentos no se encuentran afectados circuitos por déficit de capacidad de generación.**\n━━━━━━━━━━━━━━━━━━━━\n#LASTUNAS",
+    "timestamp": 1798767364,
+    "timestamp_local": 1798767364
+  },
+  {
+    "id": 23203,
+    "fecha": "31 de Dec del 2026 a las 08:31 PM",
+    "hora_utc": "2027-01-01 00:31",
+    "mensaje": "**Actualización de afectaciones eléctricas**\n━━━━━━━━━━━━━━━━━━━━\n**Se declaran en avería:**\n• TK98 – San Manuel, La Pedrera\n• TK99 – Santa Marías\n━━━━━━━━━━━━━━━━━━━━\n#LASTUNAS",
+    "timestamp": 1798763507,
+    "timestamp_local": 1798763507
+  },
+  {
+    "id": 23202,
+    "fecha": "31 de Dec del 2026 a las 08:06 PM",
+    "hora_utc": "2027-01-01 00:06",
+    "mensaje": "**Actualización de afectaciones por déficit de generación**\n━━━━━━━━━━━━━━━━━━━━\n**Afectados por déficit de capacidad de generación**\n**Desde las 19:53:**\n• TK53 – La Morena y El Malecón\n━━━━━━━━━━━━━━━━━━━━\n**Restablecidos**\n**A las 20:00:**\n• TK52 – Cobarrubia\n• TK31 – Pueblo Manatí\n• TK33 – Pueblo Manatí\n• TK34 – Pueblo Manatí\n• TK35 – Puerto Manatí\n• TK36 – El Raúl\n• TK22 – Aeropuerto Civil\n• TK23 – Veguita\n• TK32 – Fleita\n• TK30 – Meriño\n**A las 20:02:**\n• TK85 – Leningrado\n• TK108 – Tasajera\n• TK84 – Poblado Colombia\n• TK86 – Poblado Colombia\n• TK88 – Dos Hermanos\n• TK75 – Vicente Pérez\n• TK77 – San Alberto\n• TK78 – Ana Luisa\n• TK76 – El Paraíso\n**A las 20:03:**\n• 6840 – Los Kilómetros\n━━━━━━━━━━━━━━━━━━━━\n#LASTUNAS",
+    "timestamp": 1798762019,
+    "timestamp_local": 1798762019
+  },
+  {
+    "id": 23201,
+    "fecha": "31 de Dec del 2026 a las 07:35 PM",
+    "hora_utc": "2026-12-31 23:35",
+    "mensaje": "**Actualización de afectaciones por déficit de generación**\n━━━━━━━━━━━━━━━━━━━━\n**Restablecidos**\n**A las 19:21:**\n• TK20 – Becerra\n• TK21 – Tunazúcar\n• TK50 – Vázquez\n• TK51 – Vázquez\n• TK94 – Batey Menéndez\n━━━━━━━━━━━━━━━━━━━━\n#LASTUNAS",
+    "timestamp": 1798760151,
+    "timestamp_local": 1798760151
+  },
+  {
+    "id": 23200,
+    "fecha": "31 de Dec del 2026 a las 06:12 PM",
+    "hora_utc": "2026-12-31 22:12",
+    "mensaje": "🚨A las 17:58pm queda restablecido el servicio a los siguientes circuitos:\nTK43 Las Parras y Omaja\nTK44 Vivienda",
+    "timestamp": 1798755143,
+    "timestamp_local": 1798755143
+  },
+  {
+    "id": 23199,
+    "fecha": "31 de Dec del 2026 a las 05:17 PM",
+    "hora_utc": "2026-12-31 21:17",
+    "mensaje": "A las 16:58pm Queda afectado el servicio a los siguientes circuitos:\nCircuito de 33 Kv 6840 Los Kilómetros \n\nCircuito 33 Kv: 2020\nTK85 Leningrado \nTK108 Tasajera\nTK84 El Triángulo \nTK86 Poblado Colombia \nTK88 Dos Hermanos\n\nCircuito 33 Kv: 6820 Poblado Amancio\nTK75 Vicente Pérez \nTK77 San Alberto\nTK78 Ana Luisa\nTK76 El Paraíso",
+    "timestamp": 1798751879,
+    "timestamp_local": 1798751879
+  },
+  {
+    "id": 23198,
+    "fecha": "31 de Dec del 2026 a las 05:02 PM",
+    "hora_utc": "2026-12-31 21:02",
+    "mensaje": "🚨A las 16:58pm Queda afectado el servicio a los siguientes circuitos:\nTK41 Calixto\nTK42 Gastón y Arroyo Muerto\nTK45 La Ceiba",
+    "timestamp": 1798750941,
+    "timestamp_local": 1798750941
+  },
+  {
     "id": 23197,
     "fecha": "31 de Dec del 2026 a las 03:00 PM",
     "hora_utc": "2026-12-31 19:00",
-    "mensaje": "🚨A las 14:51pm Queda afectado el servicio a los siguientes circuitos:\nTK9 Aguilera,la Victoria",
+    "mensaje": "🚨A las 14:51pm Queda restablecido el servicio a los siguientes circuitos:\nTK9 Aguilera,la Victoria",
     "timestamp": 1798743631,
     "timestamp_local": 1798743631
   },
@@ -11,7 +67,7 @@
     "id": 23196,
     "fecha": "31 de Dec del 2026 a las 02:59 PM",
     "hora_utc": "2026-12-31 18:59",
-    "mensaje": "🚨A las 14:51pm queda restablecido el servicio a los siguientes circuitos:\nTK23 Veguita \nTK32 Fleytas \nTK30 Meriño\nTK36 El Raúl\nTK22 Aeropuerto\nCircuito 33 Kv: 6470-6300\nTK13 Yariguá \nTJ11 Bartle \nTK91 Macagua \nTK87 Pueblo Jobabo\nTK90 Escuela Especial Jobabo\n\nTK31 Pueblo Manatí\nTK33 Pueblo Manatí\nTK34 Pueblo Manatí\nTK107 La Islita \nTK 112 Argentina Norte \nTK111 Ramírez\n\nCircuito 33 Kv: 6230\nTK59 Vedado 3\nTK67 Porcino\nTK68 Vedado 6\nTK69 Poblado de Menéndez\nTK70 Transporte",
+    "mensaje": "🚨A las 14:51pm queda afectado el servicio a los siguientes circuitos:\nTK23 Veguita \nTK32 Fleytas \nTK30 Meriño\nTK36 El Raúl\nTK22 Aeropuerto\nCircuito 33 Kv: 6470-6300\nTK13 Yariguá \nTJ11 Bartle \nTK91 Macagua \nTK87 Pueblo Jobabo\nTK90 Escuela Especial Jobabo\n\nTK31 Pueblo Manatí\nTK33 Pueblo Manatí\nTK34 Pueblo Manatí\nTK107 La Islita \nTK 112 Argentina Norte \nTK111 Ramírez\n\nCircuito 33 Kv: 6230\nTK59 Vedado 3\nTK67 Porcino\nTK68 Vedado 6\nTK69 Poblado de Menéndez\nTK70 Transporte",
     "timestamp": 1798743566,
     "timestamp_local": 1798743566
   },
@@ -102,61 +158,5 @@
     "mensaje": "🚨A las 11:18 queda restablecido el servicio a los siguientes circuitos:\nTK99 La Pedrera\nTK98 La Pedrera\nTK93 Batey Delicia",
     "timestamp": 1798731547,
     "timestamp_local": 1798731547
-  },
-  {
-    "id": 23184,
-    "fecha": "31 de Dec del 2026 a las 11:15 AM",
-    "hora_utc": "2026-12-31 15:15",
-    "mensaje": "🚨A las 11:07 queda restablecido el servicio a los siguientes circuitos:\nTK59 Vedado 3\nTK67 Porcino \nTK68 Vedado 6\nTK69 Transporte\nTK70 Transporte",
-    "timestamp": 1798730142,
-    "timestamp_local": 1798730142
-  },
-  {
-    "id": 23183,
-    "fecha": "31 de Dec del 2026 a las 11:13 AM",
-    "hora_utc": "2026-12-31 15:13",
-    "mensaje": "🚨A las 11:07 AM Queda afectado el servicio a los siguientes circuitos:\nTK24 Reparto Santo Domingo\nTK27 La Victoria",
-    "timestamp": 1798729994,
-    "timestamp_local": 1798729994
-  },
-  {
-    "id": 23182,
-    "fecha": "31 de Dec del 2026 a las 11:06 AM",
-    "hora_utc": "2026-12-31 15:06",
-    "mensaje": "🚨A las 11:02am quedan restablecidos los siguientes circuitos :\nTK40 Vista Alegre\nTK42 Gastón\nTK45 La Ceiba\nTK41 Calixto(Bombeo El Rincón)\nTK25 4Caminos, Dormitorio.",
-    "timestamp": 1798729584,
-    "timestamp_local": 1798729584
-  },
-  {
-    "id": 23181,
-    "fecha": "31 de Dec del 2026 a las 10:52 AM",
-    "hora_utc": "2026-12-31 14:52",
-    "mensaje": "🚨A las 10:50am quedan restablecidos los siguientes circuitos :\n TK54 Vázquez",
-    "timestamp": 1798728741,
-    "timestamp_local": 1798728741
-  },
-  {
-    "id": 23180,
-    "fecha": "31 de Dec del 2026 a las 10:43 AM",
-    "hora_utc": "2026-12-31 14:43",
-    "mensaje": "🚨Se Declara en avería el circuito :\nTK43 Las Parras, Omaja y Cañada Honda",
-    "timestamp": 1798728214,
-    "timestamp_local": 1798728214
-  },
-  {
-    "id": 23179,
-    "fecha": "31 de Dec del 2026 a las 10:13 AM",
-    "hora_utc": "2026-12-31 14:13",
-    "mensaje": "🚨A las 9:54am quedan restablecidos los siguientes circuitos :\nTK13 Yariguá \nTJ11 Bartle\nTK91 Macagua\nTK87 Pueblo Jobabo\nTK90 Pueblo Jobabo\nTK107 La Islita\nTK112 Argentina Norte\nTK111 Ramírez\nTK47 La Micro (Hospital y Pediátrico)",
-    "timestamp": 1798726433,
-    "timestamp_local": 1798726433
-  },
-  {
-    "id": 23178,
-    "fecha": "31 de Dec del 2026 a las 09:24 AM",
-    "hora_utc": "2026-12-31 13:24",
-    "mensaje": "🚨A las 9:14am quedan restablecidos los siguientes circuitos :\nTK20 Becerra\nTK21 Tunazucar\nTK50 Vázquez\nTK51 Vázquez",
-    "timestamp": 1798723468,
-    "timestamp_local": 1798723468
   }
 ]
