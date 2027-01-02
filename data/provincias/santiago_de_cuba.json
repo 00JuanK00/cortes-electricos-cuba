@@ -1,5 +1,29 @@
 [
   {
+    "id": 63418,
+    "fecha": "02 de Jan del 2027 a las 05:29 AM",
+    "hora_utc": "2027-01-02 09:29",
+    "mensaje": "🛑Estimados clientes se les informa que la línea 33kw que alimenta los Ramales de II Frente y Songo se encuentra en avería. Disculpen las molestias ocasionadas.",
+    "timestamp": 1798882179,
+    "timestamp_local": 1798882179
+  },
+  {
+    "id": 63416,
+    "fecha": "01 de Jan del 2027 a las 11:02 PM",
+    "hora_utc": "2027-01-02 03:02",
+    "mensaje": "🛑Actualización de los circuitos que se encuentran afectados por Déficit \nCircuito 3 de Palma\nLínea 5385 secc Palma-San Luis",
+    "timestamp": 1798858925,
+    "timestamp_local": 1798858925
+  },
+  {
+    "id": 63415,
+    "fecha": "01 de Jan del 2027 a las 11:01 PM",
+    "hora_utc": "2027-01-02 03:01",
+    "mensaje": "🛑Actualización de los circuitos que se encuentran con servicio con cierre 10:30 pm\nCircuitos 1 y 2  Contramaestre\nRamal Hospital Contramaestre\nCircuito 14\nCircuito 21",
+    "timestamp": 1798858860,
+    "timestamp_local": 1798858860
+  },
+  {
     "id": 63414,
     "fecha": "01 de Jan del 2027 a las 10:06 PM",
     "hora_utc": "2027-01-02 02:06",
@@ -126,37 +150,5 @@
     "mensaje": "🛑Se incorporan a la afectación con cierre 5:30 pm\nRamal Hospital Contramaestre\nLínea 5380 Mella",
     "timestamp": 1798841101,
     "timestamp_local": 1798841101
-  },
-  {
-    "id": 63398,
-    "fecha": "01 de Jan del 2027 a las 04:59 PM",
-    "hora_utc": "2027-01-01 20:59",
-    "mensaje": "🛑Se incorporan a la afectación con cierre 4:45 pm\nCircuitos 1 y 2 Contramaestre",
-    "timestamp": 1798837182,
-    "timestamp_local": 1798837182
-  },
-  {
-    "id": 63397,
-    "fecha": "01 de Jan del 2027 a las 04:45 PM",
-    "hora_utc": "2027-01-01 20:45",
-    "mensaje": "🛑Actualización de los circuitos que se encuentran afectados por Déficit con cierre 4:30 pm\nLínea San Juan\nCircuito 20\nCircuito 8\nCircuito 1 y 4 de Palma\nCircuito 13\nCircuito 2\nLínea 5385 secc Palma-San Luis\nCircuito 3\nLínea 4385 y 4390 Contramaestre",
-    "timestamp": 1798836337,
-    "timestamp_local": 1798836337
-  },
-  {
-    "id": 63396,
-    "fecha": "01 de Jan del 2027 a las 03:40 PM",
-    "hora_utc": "2027-01-01 19:40",
-    "mensaje": "🛑Actualización de los circuitos que se encuentran afectados por Déficit con cierre 3:30 pm\nCircuito 12\nCircuito 23\nCircuito 25",
-    "timestamp": 1798832436,
-    "timestamp_local": 1798832436
-  },
-  {
-    "id": 63395,
-    "fecha": "01 de Jan del 2027 a las 03:01 PM",
-    "hora_utc": "2027-01-01 19:01",
-    "mensaje": "🛑Con servicio el Ramal Hospital Contramaestre con cierre 12:40 pm",
-    "timestamp": 1798830088,
-    "timestamp_local": 1798830088
   }
 ]
