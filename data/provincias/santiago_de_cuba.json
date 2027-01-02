@@ -1,5 +1,101 @@
 [
   {
+    "id": 63414,
+    "fecha": "01 de Jan del 2027 a las 10:06 PM",
+    "hora_utc": "2027-01-02 02:06",
+    "mensaje": "🛑Se incorpora a la afectación el circuito 25 cierre 10 pm",
+    "timestamp": 1798855617,
+    "timestamp_local": 1798855617
+  },
+  {
+    "id": 63413,
+    "fecha": "01 de Jan del 2027 a las 10:06 PM",
+    "hora_utc": "2027-01-02 02:06",
+    "mensaje": "🛑Con servicio la línea 5330 El Cristo cierre 10 pm",
+    "timestamp": 1798855590,
+    "timestamp_local": 1798855590
+  },
+  {
+    "id": 63412,
+    "fecha": "01 de Jan del 2027 a las 09:41 PM",
+    "hora_utc": "2027-01-02 01:41",
+    "mensaje": "🛑Actualización de los circuitos que se encuentran con servicio con cierre 9:20 pm\nCircuito 12\nCircuito 20",
+    "timestamp": 1798854107,
+    "timestamp_local": 1798854107
+  },
+  {
+    "id": 63411,
+    "fecha": "01 de Jan del 2027 a las 09:06 PM",
+    "hora_utc": "2027-01-02 01:06",
+    "mensaje": "🛑Con servicio con cierre 8:50 pm\nCircuito 1 de Palma",
+    "timestamp": 1798852010,
+    "timestamp_local": 1798852010
+  },
+  {
+    "id": 63410,
+    "fecha": "01 de Jan del 2027 a las 08:47 PM",
+    "hora_utc": "2027-01-02 00:47",
+    "mensaje": "📌Actualización de afectaciones por déficit:\nEn estos momentos la provincia tiene:\n77 MW afectados. \nCon servicio 80 MW",
+    "timestamp": 1798850830,
+    "timestamp_local": 1798850830
+  },
+  {
+    "id": 63409,
+    "fecha": "01 de Jan del 2027 a las 08:46 PM",
+    "hora_utc": "2027-01-02 00:46",
+    "mensaje": "🛑Actualización de los circuitos que se encuentran afectados por Déficit con cierre 8 pm\nLínea 5335 Guamá\nCircuito 7 secc",
+    "timestamp": 1798850794,
+    "timestamp_local": 1798850794
+  },
+  {
+    "id": 63408,
+    "fecha": "01 de Jan del 2027 a las 08:45 PM",
+    "hora_utc": "2027-01-02 00:45",
+    "mensaje": "🛑Actualización de los circuitos que se encuentran con servicio con cierre 8 pm\nLínea San Juan\nCircuitos 2, 3 y 4 de Palma\nCircuito 2\nLínea 5385 secc Palma-San Luis\nLínea 4390 Contramaestre\nCircuito 26",
+    "timestamp": 1798850705,
+    "timestamp_local": 1798850705
+  },
+  {
+    "id": 63407,
+    "fecha": "01 de Jan del 2027 a las 07:50 PM",
+    "hora_utc": "2027-01-01 23:50",
+    "mensaje": "🛑Con servicio con cierre 7:40 pm\nCircuito 25",
+    "timestamp": 1798847428,
+    "timestamp_local": 1798847428
+  },
+  {
+    "id": 63406,
+    "fecha": "01 de Jan del 2027 a las 07:36 PM",
+    "hora_utc": "2027-01-01 23:36",
+    "mensaje": "🛑Con servicio con cierre 7:30 pm\nCircuito 8\nCircuito 23",
+    "timestamp": 1798846574,
+    "timestamp_local": 1798846574
+  },
+  {
+    "id": 63405,
+    "fecha": "01 de Jan del 2027 a las 06:52 PM",
+    "hora_utc": "2027-01-01 22:52",
+    "mensaje": "🛑Con servicio con cierre 6:40 pm\nLínea 4385 Contramaestre",
+    "timestamp": 1798843951,
+    "timestamp_local": 1798843951
+  },
+  {
+    "id": 63404,
+    "fecha": "01 de Jan del 2027 a las 06:32 PM",
+    "hora_utc": "2027-01-01 22:32",
+    "mensaje": "🛑Actualización de los circuitos que se encuentran afectados por Déficit con cierre 6:15 pm \nCircuito 26\nCircuito 2 de Palma",
+    "timestamp": 1798842767,
+    "timestamp_local": 1798842767
+  },
+  {
+    "id": 63403,
+    "fecha": "01 de Jan del 2027 a las 06:30 PM",
+    "hora_utc": "2027-01-01 22:30",
+    "mensaje": "🛑Actualización de los circuitos que se encuentran afectados por Déficit \nMW Afectados- 86\nMW Servidos -80\n📌 Circuitos con mayor tiempo de afectación:\n➡️Línea 5330 El Cristo: 10 horas y 49 minutos.\n➡️Línea 5395 San Luis: 3 horas y 50 minutos.\n➡️Circuito 23: 2 horas y 46 minutos.\n➡️Circuito 25: 2 horas y 45 minutos.\n➡️Circuito 12: 2 horas y 44 minutos.\n➡️Circuito 8: 2 horas y 14 minutos.\n➡️Circuito 4 de Palma: 2 horas y 13 minutos.\n\n👉🏽Si usted presenta afectaciones superiores a los tiempos aquí informados, puede ser a causa de averías u otras incidencias no relacionadas con la afectación por Déficit de Generación. En esos casos le pedimos contactarnos por las vías establecidas.",
+    "timestamp": 1798842626,
+    "timestamp_local": 1798842626
+  },
+  {
     "id": 63402,
     "fecha": "01 de Jan del 2027 a las 06:24 PM",
     "hora_utc": "2027-01-01 22:24",
@@ -62,93 +158,5 @@
     "mensaje": "🛑Con servicio el Ramal Hospital Contramaestre con cierre 12:40 pm",
     "timestamp": 1798830088,
     "timestamp_local": 1798830088
-  },
-  {
-    "id": 63394,
-    "fecha": "01 de Jan del 2027 a las 01:07 PM",
-    "hora_utc": "2027-01-01 17:07",
-    "mensaje": "🛑Estimados clientes se les informa que en estos momentos se encuentra en avería el Ramal Las Coloradas-Guamá. Disculpen las molestias ocasionadas.",
-    "timestamp": 1798823266,
-    "timestamp_local": 1798823266
-  },
-  {
-    "id": 63393,
-    "fecha": "01 de Jan del 2027 a las 01:06 PM",
-    "hora_utc": "2027-01-01 17:06",
-    "mensaje": "🚨Estimados clientes se les informa que la Subestación de Sevilla se encuentra disparada afectando la línea 5975 Baconao. Disculpen las molestias ocasionadas.",
-    "timestamp": 1798823183,
-    "timestamp_local": 1798823183
-  },
-  {
-    "id": 63392,
-    "fecha": "01 de Jan del 2027 a las 01:03 PM",
-    "hora_utc": "2027-01-01 17:03",
-    "mensaje": "🛑Se incorpora a la afectación la línea 5380 Mella con cierre 12:10 pm",
-    "timestamp": 1798822980,
-    "timestamp_local": 1798822980
-  },
-  {
-    "id": 63390,
-    "fecha": "01 de Jan del 2027 a las 12:25 PM",
-    "hora_utc": "2027-01-01 16:25",
-    "mensaje": "🛑Actualización de los circuitos que se encuentran con servicio con cierre 12 pm\nCircuito 24\nCircuito 1\nCircuito 13\nCircuito 2\nLínea 5380 Mella\nCircuitos 1 y 2 Contramaestre",
-    "timestamp": 1798820708,
-    "timestamp_local": 1798820708
-  },
-  {
-    "id": 63389,
-    "fecha": "01 de Jan del 2027 a las 11:38 AM",
-    "hora_utc": "2027-01-01 15:38",
-    "mensaje": "🛑Con servicio con cierre 11 am\nCircuito 1 de Palma",
-    "timestamp": 1798817936,
-    "timestamp_local": 1798817936
-  },
-  {
-    "id": 63388,
-    "fecha": "01 de Jan del 2027 a las 10:16 AM",
-    "hora_utc": "2027-01-01 14:16",
-    "mensaje": "🛑Actualización de los circuitos que se encuentran con servicio con cierre 10 am\nLínea 5395 San Luis\nLíneas 4385 y 4390 Contramaestre",
-    "timestamp": 1798813019,
-    "timestamp_local": 1798813019
-  },
-  {
-    "id": 63387,
-    "fecha": "01 de Jan del 2027 a las 10:04 AM",
-    "hora_utc": "2027-01-01 14:04",
-    "mensaje": "🛑📌Actualización de afectaciones por déficit:\nEn estos momentos la provincia tiene:\n15 MW afectados. \nCon servicio 115 MW",
-    "timestamp": 1798812257,
-    "timestamp_local": 1798812257
-  },
-  {
-    "id": 63386,
-    "fecha": "01 de Jan del 2027 a las 09:35 AM",
-    "hora_utc": "2027-01-01 13:35",
-    "mensaje": "🛑Actualización de los circuitos que se encuentran con servicio con cierre 9:30 am\nCircuito 4 de Palma\nCircuito 23\nCircuito 25\nCircuito 14\nCircuito 8",
-    "timestamp": 1798810550,
-    "timestamp_local": 1798810550
-  },
-  {
-    "id": 63385,
-    "fecha": "01 de Jan del 2027 a las 09:11 AM",
-    "hora_utc": "2027-01-01 13:11",
-    "mensaje": "🛑Se incorpora a la afectación con cierre 8:40 am\nRamal Hospital Contramaestre",
-    "timestamp": 1798809107,
-    "timestamp_local": 1798809107
-  },
-  {
-    "id": 63384,
-    "fecha": "01 de Jan del 2027 a las 08:47 AM",
-    "hora_utc": "2027-01-01 12:47",
-    "mensaje": "🛑Actualización de los circuitos que se encuentran afectados por Déficit con cierre 8:20 am\nCircuitos 1 y 2 de Contramaestre",
-    "timestamp": 1798807629,
-    "timestamp_local": 1798807629
-  },
-  {
-    "id": 63383,
-    "fecha": "01 de Jan del 2027 a las 08:25 AM",
-    "hora_utc": "2027-01-01 12:25",
-    "mensaje": "🛑Actualización de los circuitos que se encuentran afectados por Déficit con cierre 8 am\nLínea 5395 San Luis\nCircuitos 1 y 4 de Palma\nCircuito 23\nCircuito 8\nCircuito 25\nLínea 4385 y 4390 Contramaestre\nCircuito 24\nCircuito 1\nCircuito 13\nCircuito 2\nCircuito 14\nLínea 5380 Mella",
-    "timestamp": 1798806304,
-    "timestamp_local": 1798806304
   }
 ]
